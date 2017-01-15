@@ -1,3 +1,14 @@
-okyy
+**Introduction**
 
-okkkk
+**Chatrooms Master List**
+* [Master List](https://github.com/Blanoir/Dollars-Chatroom-Directory/wiki)
+
+**Text Chat Only**
+
+**Voice Chat Supported**
+
+**Role-play**
+
+**Chats for Missions**
+
+**Non-English Chats**
