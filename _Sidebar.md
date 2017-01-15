@@ -1,5 +1,7 @@
 **Introduction**
 
+**Email List**
+
 **Chatrooms Master List**
 * [Master List](https://github.com/Blanoir/Dollars-Chatroom-Directory/wiki)
 
