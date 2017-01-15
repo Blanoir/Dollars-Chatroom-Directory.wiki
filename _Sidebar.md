@@ -7,7 +7,7 @@
 * [Master List](https://github.com/Blanoir/Dollars-Chatroom-Directory/wiki)
 
 **Social Media**
-* __Master List__
+__Master List__
 
 **Text Chat Only**
 
