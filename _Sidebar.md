@@ -35,6 +35,6 @@
 * [Non-English Groups](https://github.com/Blanoir/Dollars-Chatroom-Directory/wiki/Language-Specific-Groups)
 
 **Apps**
-
 * [Dollars Applications](https://github.com/Blanoir/Dollars-Chatroom-Directory/wiki/Dollars-Mobile-Apps)
+* [Submit a New App](https://github.com/Blanoir/Dollars-Chatroom-Directory/wiki/Found-a-New-App%3F)
 
