@@ -1,5 +1,5 @@
 **Welcome to the Chatrooms Directory!**
-* [Introduction](https://github.com/Blanoir/Dollars-Chatroom-Directory/wiki/Introduction)
+[Introduction](https://github.com/Blanoir/Dollars-Chatroom-Directory/wiki/Introduction)
 **Email List**
 * [Email List](https://github.com/Blanoir/Dollars-Chatroom-Directory/wiki/Email-List)
 **Chatrooms Master List**
