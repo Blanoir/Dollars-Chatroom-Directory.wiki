@@ -6,6 +6,7 @@
 
 **Chatrooms Master List**
 * [Master List](https://github.com/Blanoir/Dollars-Chatroom-Directory/wiki/Master-List)
+* [Is your Dollars group not here?](https://github.com/Blanoir/Dollars-Chatroom-Directory/wiki/Submit-a-New-Group)
 
 **Social Media**
 * [Social Media List](https://github.com/Blanoir/Dollars-Chatroom-Directory/wiki/Social-Media-List)
