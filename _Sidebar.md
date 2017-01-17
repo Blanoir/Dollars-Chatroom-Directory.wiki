@@ -6,10 +6,11 @@
 
 **Chatrooms Master List**
 * [Master List](https://github.com/Blanoir/Dollars-Chatroom-Directory/wiki/Master-List)
-* [Submit a new Dollars group](https://github.com/Blanoir/Dollars-Chatroom-Directory/wiki/Submit-a-New-Group)
+* [Submit a New Dollars Group](https://github.com/Blanoir/Dollars-Chatroom-Directory/wiki/Submit-a-New-Entry)
 
 **Social Media**
 * [Social Media List](https://github.com/Blanoir/Dollars-Chatroom-Directory/wiki/Social-Media-List)
+* [Submit a New Social Media](https://github.com/Blanoir/Dollars-Chatroom-Directory/wiki/Submit-a-New-Entry)
 
 **Text Chats**
 * [Text Chat Overview](https://github.com/Blanoir/Dollars-Chatroom-Directory/wiki/Text-Chat-Overview)
@@ -22,11 +23,15 @@
 
 **Looking for Missions?**
 * [Chats for Missions](https://github.com/Blanoir/Dollars-Chatroom-Directory/wiki/Missions-in-Groups)
+* [Other Missions Sources](https://github.com/Blanoir/Dollars-Chatroom-Directory/wiki/Dollars-Missions)
 
 **Non-English?**
 * [Non-English Groups](https://github.com/Blanoir/Dollars-Chatroom-Directory/wiki/Language-Specific-Groups)
 
 **Apps**
 * [Dollars Applications](https://github.com/Blanoir/Dollars-Chatroom-Directory/wiki/Dollars-Mobile-Apps)
-* [Submit a New App](https://github.com/Blanoir/Dollars-Chatroom-Directory/wiki/Found-a-New-App%3F)
+* [Submit a New App](https://github.com/Blanoir/Dollars-Chatroom-Directory/wiki/Submit-a-New-Entry)
 
+**Issues**
+* [Troubleshooting](https://github.com/Blanoir/Dollars-Chatroom-Directory/wiki/Troubleshooting)
+* [Policies](https://github.com/Blanoir/Dollars-Chatroom-Directory/wiki/Policies)
