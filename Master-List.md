@@ -8,4 +8,10 @@
 
 * [Dollars Telegram](https://github.com/Blanoir/Dollars-Chatroom-Directory/wiki/Dollars-Telegram)
 
+* [Dollars Plug.DJ](https://github.com/Blanoir/Dollars-Chatroom-Directory/wiki/Dollars-Plug.DJ)
+
+* [Dollars IRC](https://github.com/Blanoir/Dollars-Chatroom-Directory/wiki/Dollars-IRC)
+
+* [Drrr Chat Lounge](https://github.com/Blanoir/Dollars-Chatroom-Directory/wiki/Drrr-Chat-Lounge)
+
 * [Dollars Social Media](https://github.com/Blanoir/Dollars-Chatroom-Directory/wiki/Social-Media-List)
