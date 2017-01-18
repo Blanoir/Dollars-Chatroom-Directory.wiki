@@ -27,4 +27,4 @@ Also, this directory includes:
 In addition, if you are the admin of a Dollars communications group that is ***not*** listed in this directory then please see [this page](https://github.com/Blanoir/Dollars-Chatroom-Directory/wiki/Submit-a-New-Entry).
 If you are looking to make a brand new Dollars chat community, then please read the [policies](https://github.com/Blanoir/Dollars-Chatroom-Directory/wiki/Policies) and then send an email to DollarsMission@gmail.com explaining your idea.
 
-*Having trouble on this wiki? Read [this](https://github.com/Blanoir/Dollars-Chatroom-Directory/wiki/Troubleshooting)*
+*Having trouble on this wiki? Read [this](https://github.com/Blanoir/Dollars-Chatroom-Directory/wiki/Troubleshooting).*
