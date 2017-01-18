@@ -10,7 +10,7 @@ We aim to create a positive and helpful community geared toward improving lives 
 
 This directory is made for the purpose of the documentation of all the most common and efficient ways that Dollars members worldwide are using to communicate with one another! 
 
-While The Dollars *technically* has no hierarchy or leaders, this is about as official of a list as it can get, being the list for the [Dollars BBS](dollars-bbs.org), which is the largest english-speaking Dollars community.
+While The Dollars *technically* has no hierarchy or leaders, this is about as official of a list as it can get, being the list for the [Dollars BBS](http://dollars-bbs.org/about.html), which is the largest english-speaking Dollars community.
 
 This directory has been broken up into smaller sections to streamline the path to the chatroom you are looking for!
 * [Complete list of Chatrooms](https://github.com/Blanoir/Dollars-Chatroom-Directory/wiki/Master-List)
