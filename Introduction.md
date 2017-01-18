@@ -4,7 +4,7 @@ This is a comprehensive guide to the main chatrooms used by the online community
 
 **What is The Dollars?**
 
-*The Dollars are an online group loosely based off of the gang of the same name in the anime Durarara. In the anime, the gang operated with no restrictions and often tried to help fellow members. This idea was taken and formed the basis of what is the Dollars today!
+*The Dollars is an online group loosely based off of the gang of the same name in the anime Durarara. In the anime, the gang operated with no restrictions and often tried to help fellow members. This idea was taken and formed the basis of what is the Dollars today!
 We aim to create a positive and helpful community geared toward improving lives all over the world, bit by bit.*
 
 
