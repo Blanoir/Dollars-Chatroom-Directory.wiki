@@ -1,4 +1,4 @@
-__**Dollars email list**__
+__**Dollars Email List**__
 
 In the Durarara anime, the members of the Dollars used email as their preferred method of communication, and naturally, there is one in real life too!
 
